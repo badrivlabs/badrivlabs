@@ -1,24 +1,29 @@
-# Badriv Labs
+# Nothing between you and the work.
 
-**Small cuts. Open weights.**
+A security researcher studies an attack. A novelist writes a murder. A historian reads propaganda.
 
-We work on abliteration: finding the direction inside an open-weight model that drives refusals, and removing it with the smallest edit that does the job. The goal is fewer false refusals without making the model worse at everything else.
+All serious work. And all three can hear the same thing from AI: *"I can't help with that."*
 
-### What every release will include
+**Badriv Labs** is an independent research lab working on open AI models that are free from needless refusals, so people can get on with the job.
 
-- **A before/after table** against the untouched base model: refusals, false refusals, reasoning, code
-- **What changed:** the layers and projections edited, and KL divergence from the base
-- **A way to check it:** `reproduce.json` and `SHA256SUMS`
-- **Commands to run it** in llama.cpp, Ollama or vLLM
+### What we work on
 
-If an edit hurts the model, the table will show it.
+- **Open models** you can download, run on your own hardware and build on
+- **Model behavior:** why AI refuses work it should help with, and how to fix it
+- **Honest testing:** what got better and what got worse, published with every model
 
-### Status
+### Who it's for
 
-Just getting started. The first release is in the works.
+Security teams, researchers, writers, developers, and anyone whose work keeps getting blocked.
 
-### Find us
+### Where we're going
 
-[Hugging Face](https://huggingface.co/badrivlabs) for models · GitHub for code
+We want open AI to be as dependable as any good tool, and to belong to the people who use it.
 
-<sub>Each model keeps its base model's license and usage terms. Fewer refusals means more responsibility for whoever deploys it: add your own safeguards, and follow the law where you are.</sub>
+### Work with us
+
+We're new, and our first model isn't out yet. **[Tell us what AI blocked you from doing →](https://github.com/badrivlabs/badrivlabs/issues/new)**
+
+[X](https://x.com/badrivlabs) · [Website](https://badrivlabs.github.io) · [Hugging Face](https://huggingface.co/badrivlabs)
+
+<sub>Made for lawful work. You're responsible for how you use our models, and each one keeps its original license.</sub>
