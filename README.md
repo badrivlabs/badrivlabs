@@ -4,11 +4,11 @@ A security researcher studies an attack. A novelist writes a murder. A historian
 
 All serious work. And all three can hear the same thing from AI: *"I can't help with that."*
 
-**Badriv Labs** is an independent research lab working on open AI models that are free from needless refusals, so people can get on with the job.
+**Badriv Labs** is an independent research lab working on open-weight AI models that are free from needless refusals, so people can get on with the job.
 
 ### What we work on
 
-- **Open models** you can download, run on your own hardware and build on
+- **Open-weight models** you can download, run on your own hardware and build on
 - **Model behavior:** why AI refuses work it should help with, and how to fix it
 - **Honest testing:** what got better and what got worse, published with every model
 
@@ -18,7 +18,7 @@ Security teams, researchers, writers, developers, and anyone whose work keeps ge
 
 ### Where we're going
 
-We want open AI to be as dependable as any good tool, and to belong to the people who use it.
+We want open-weight AI to be as dependable as any good tool, and to belong to the people who use it.
 
 ### Work with us
 
